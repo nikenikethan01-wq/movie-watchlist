@@ -1,4 +1,169 @@
-body{
-    background-color: black;
-    color: white;
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: gray;
+}
+
+.app-container {
+  width: 550px;
+  font-family: "Inter", sans-serif;
+}
+
+header {
+  height: 208px;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
+    url("./assets/hero.png");
+  background-size: cover;
+  background-position: center 30%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  color: white;
+}
+
+header > h1 {
+  font-size: 2.67rem;
+  font-weight: 800;
+}
+
+header > a {
+  all: unset;
+  font-size: 0.875rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.search-bar {
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 462px;
+  height: 38px;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5px;
+  border: 1px solid #d1d5db;
+  overflow: hidden;
+  z-index: 9;
+}
+
+.search-bar > i {
+  color: #9ca3af;
+  margin: 0 10px;
+  font-size: 1rem;
+}
+
+input {
+  flex-grow: 1;
+  line-height: 1.25rem;
+  border: none;
+  outline: none;
+}
+
+input::placeholder {
+  font-size: 0.85rem;
+  line-height: 1.25;
+}
+
+.search-bar button {
+  height: 100%;
+  width: 120px;
+  font-size: 0.8rem;
+  border: none;
+  border-left: 1px solid #d1d5db;
+  cursor: pointer;
+}
+
+main {
+  padding-top: 40px;
+  min-height: 571px;
+  background-color: white;
+  position: relative;
+  background-repeat: no-repeat;
+  background-position: center center;
+  padding-bottom: 30px;
+}
+
+main.empty-index {
+  background-image: url("./assets/no-data-initial.png");
+}
+
+main.empty-watchlist {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+.watchlist-add-btn {
+  border: none;
+  font-size: 1rem;
+  background: none;
+  cursor: pointer;
+}
+
+.movie-container:last-child {
+  border: none;
+}
+
+.movie-container {
+  width: 462px;
+  margin: 0 auto;
+  border-bottom: 1.5px solid #e5e7eb;
+}
+
+.movie-content {
+  display: flex;
+  gap: 1.25rem;
+  padding-bottom: 20px;
+  padding-top: 20px;
+}
+
+.movie-content > img {
+  width: 99px;
+}
+
+.movie-title {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.movie-title > h2 {
+  font-size: 1.125rem;
+  line-height: 20px;
+}
+.movie-title > span {
+  font-size: 0.75rem;
+}
+
+.movie-info > span {
+  font-size: 0.75rem;
+  margin-right: 1rem;
+}
+
+.movie-info > button {
+  border: none;
+  background-color: white;
+  cursor: pointer;
+}
+
+.movie-text {
+  color: #6b7280;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+.checkedButton {
+  color: #6b7280;
 }
